@@ -1,6 +1,6 @@
 # Multiple pages
 To have flame compile multiple pages you need to add them to your ```flame.lua``` config file. If this is your first time opening this file it might look like below
-```
+```lua
 options = {}
 -- Configure site
 options.flame_site_title = 'My Amazing Cool Site'
