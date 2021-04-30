@@ -1,0 +1,2 @@
+# Flame Wiki
+Yay, docs.
